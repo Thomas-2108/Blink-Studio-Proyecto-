@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Love+Ya+Like+A+Sister&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Love Ya Like A Sister', cursive;
+    color: white;
+}
+
+.fondo-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.5);
+}
+
+header {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80px;
+    padding: 0 20px;
+}
+
+.logo {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 60px;
+    width: auto;
+    filter: brightness(0) invert(1);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+h1, section {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(8px);
+    border-radius: 10px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        padding: 10px;
+        min-height: auto;
+    }
+
+    .logo {
+        position: static;
+        transform: none;
+        height: 40px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 5px 8px;
+        font-size: 14px;
+    }
+
+    h1, section {
+        margin: 15px 10px;
+        padding: 15px;
+    }
+
+    footer {
+        flex-wrap: wrap;
+        gap: 10px 20px;
+    }
+}
